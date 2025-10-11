@@ -1,0 +1,122 @@
+[
+    {
+        "name":"Ancient Ruins",
+        "prompt":"Ancient Ruins, historical decay, timeless aura"
+    },
+    {
+        "name":"Art Galleries",
+        "prompt":"Art Galleries, modern, spacious, curated art"
+    },
+    {
+        "name":"Boardwalks",
+        "prompt":"Boardwalks, coastal paths, scenic ocean views"
+    },
+    {
+        "name":"Botanical Gardens",
+        "prompt":"Botanical Gardens, lush greenery, serene paths"
+    },
+    {
+        "name":"Bridges",
+        "prompt":"Bridges, engineering marvels, spanning waterways"
+    },
+    {
+        "name":"Castles",
+        "prompt":"Castles, medieval grandeur, stone fortresses"
+    },
+    {
+        "name":"City Parks",
+        "prompt":"City Parks, urban green spaces, public life"
+    },
+    {
+        "name":"Corporate Campuses",
+        "prompt":"Corporate Campuses, modern offices, landscaped"
+    },
+    {
+        "name":"Desert Landscapes",
+        "prompt":"Desert Landscapes, arid expanses, minimalistic"
+    },
+    {
+        "name":"Educational Campuses",
+        "prompt":"Educational Campuses, scholarly buildings, greens"
+    },
+    {
+        "name":"Forest Cabins",
+        "prompt":"Forest Cabins, secluded, wooden, surrounded by nature"
+    },
+    {
+        "name":"Harborfronts",
+        "prompt":"Harborfronts, bustling ports, maritime life"
+    },
+    {
+        "name":"Highways",
+        "prompt":"Highways, long stretches, fast-moving scenes"
+    },
+    {
+        "name":"Historic Districts",
+        "prompt":"Historic Districts, preserved buildings, cultural heritage"
+    },
+    {
+        "name":"Industrial Areas",
+        "prompt":"Industrial Areas, functional structures, raw appeal"
+    },
+    {
+        "name":"Lakeside Promenades",
+        "prompt":"Lakeside Promenades, peaceful walks, waterfront views"
+    },
+    {
+        "name":"Marketplaces",
+        "prompt":"Marketplaces, vibrant stalls, bustling crowds"
+    },
+    {
+        "name":"Mountain Resorts",
+        "prompt":"Mountain Resorts, scenic views, rustic charm"
+    },
+    {
+        "name":"Museum Complexes",
+        "prompt":"Museum Complexes, cultural hubs, educational"
+    },
+    {
+        "name":"Palace Grounds",
+        "prompt":"Palace Grounds, royal gardens, opulent architecture"
+    },
+    {
+        "name":"Religious Sites",
+        "prompt":"Religious Sites, spiritual sanctuaries, ornate design"
+    },
+    {
+        "name":"Residential Streets",
+        "prompt":"Residential Streets, quaint homes, daily life"
+    },
+    {
+        "name":"Riverbanks",
+        "prompt":"Riverbanks, flowing water, natural borders"
+    },
+    {
+        "name":"Rooftops",
+        "prompt":"Rooftops, city vistas, hidden spaces"
+    },
+    {
+        "name":"Seaside Villages",
+        "prompt":"Seaside Villages, quaint, coastal charm"
+    },
+    {
+        "name":"Shopping Districts",
+        "prompt":"Shopping Districts, retail therapy, modern aesthetics"
+    },
+    {
+        "name":"Sports Arenas",
+        "prompt":"Sports Arenas, large crowds, competitive spirit"
+    },
+    {
+        "name":"Train Stations",
+        "prompt":"Train Stations, historic terminals, bustling departures"
+    },
+    {
+        "name":"Urban Alleys",
+        "prompt":"Urban Alleys, narrow, graffiti walls"
+    },
+    {
+        "name":"Waterfalls",
+        "prompt":"Waterfalls, natural wonders, dramatic drops"
+    }
+]

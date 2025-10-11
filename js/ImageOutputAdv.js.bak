@@ -1,0 +1,60 @@
+import { app } from "../../scripts/app.js";
+
+const inactiveColor = "#444444";
+
+const findWidgetByName = (node, name) => {
+    return node.widgets ? node.widgets.find((w) => w.name === name) : null;
+};
+
+const doesInputWithNameExist = (node, name) => {
+    return node.inputs ? node.inputs.some((input) => input.name === name) : false;
+};
+
+const HIDDEN_TAG = "tschide";
+
+let origProps = {};
+
+// Hide Widget completely
+function hideWidget(node, widget) {
+    if (!widget) return;
+    
+    // Make the widget invisible and non-functional
+    widget.type = "converted-widget";
+    widget.computeSize = () => [0, -4]; // Negative height to hide
+    
+    // Calculate the new height for the node
+    const newHeight = node.computeSize()[1];
+    node.setSize([node.size[0], newHeight]);
+}
+
+app.registerExtension({
+    name: "NBA.ImageOutputAdv",
+    nodeCreated(node) {
+        if (node.comfyClass == "ImageOutputAdv") {
+            node.bgcolor = inactiveColor;
+            node.color = inactiveColor;
+            
+            // Hide only the save_trigger widget (keep mode visible)
+            hideWidget(node, findWidgetByName(node, "save_trigger"));
+            
+            // Add the save button
+            node.addWidget("button", "💾 Save Image", "", () => {
+                const saveTriggerWidget = findWidgetByName(node, "save_trigger");
+                saveTriggerWidget.value = (saveTriggerWidget.value + 1) % 1000;
+                app.queuePrompt(0, 1);
+            });
+        }
+        if (node.comfyClass == "ImageChecker") {
+            node.bgcolor = inactiveColor;
+            node.color = inactiveColor;
+            // Hide the pass_trigger widget
+            hideWidget(node, findWidgetByName(node, "pass_trigger"));
+            // Add the pass button
+            node.addWidget("button", "✔️ Pass", "", () => {
+                const passTriggerWidget = findWidgetByName(node, "pass_trigger");
+                passTriggerWidget.value = (passTriggerWidget.value + 1) % 1000;
+                app.queuePrompt(0, 1);
+            });
+        }
+    },
+}); 

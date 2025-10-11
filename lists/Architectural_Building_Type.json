@@ -1,0 +1,202 @@
+[
+    {
+        "name":"Airport",
+        "prompt":"Airport, spacious terminals, modern structures"
+    },
+    {
+        "name":"Apartment Building",
+        "prompt":"Apartment Building, multi-family, balconies"
+    },
+    {
+        "name":"Bank",
+        "prompt":"Bank, secure, classical columns"
+    },
+    {
+        "name":"Barn",
+        "prompt":"Barn, rural, large wooden doors"
+    },
+    {
+        "name":"Castle",
+        "prompt":"Castle, historical, fortified walls"
+    },
+    {
+        "name":"Cathedral",
+        "prompt":"Cathedral, large stained glass, towers"
+    },
+    {
+        "name":"Cinema",
+        "prompt":"Cinema, art deco marquee, neon lights"
+    },
+    {
+        "name":"City Hall",
+        "prompt":"City Hall, grand facade, public space"
+    },
+    {
+        "name":"College Campus",
+        "prompt":"College Campus, academic buildings, green lawns"
+    },
+    {
+        "name":"Courthouse",
+        "prompt":"Courthouse, stately, pillars"
+    },
+    {
+        "name":"Factory",
+        "prompt":"Factory, industrial, large windows"
+    },
+    {
+        "name":"Farmhouse",
+        "prompt":"Farmhouse, rustic, porch"
+    },
+    {
+        "name":"Fire Station",
+        "prompt":"Fire Station, red doors, functional"
+    },
+    {
+        "name":"Gallery",
+        "prompt":"Gallery, open spaces, minimalist"
+    },
+    {
+        "name":"Hospital",
+        "prompt":"Hospital, functional, emergency access"
+    },
+    {
+        "name":"Hotel",
+        "prompt":"Hotel, luxurious, grand lobby"
+    },
+    {
+        "name":"Library",
+        "prompt":"Library, extensive archives, reading areas"
+    },
+    {
+        "name":"Lighthouse",
+        "prompt":"Lighthouse, coastal, beacon tower"
+    },
+    {
+        "name":"Mansion",
+        "prompt":"Mansion, large estate, private"
+    },
+    {
+        "name":"Mausoleum",
+        "prompt":"Mausoleum, solemn, marble"
+    },
+    {
+        "name":"Museum",
+        "prompt":"Museum, educational exhibits, iconic entrance"
+    },
+    {
+        "name":"Observatory",
+        "prompt":"Observatory, dome roof, isolated"
+    },
+    {
+        "name":"Office Building",
+        "prompt":"Office Building, glass facade, skyscraper"
+    },
+    {
+        "name":"Opera House",
+        "prompt":"Opera House, ornate interiors, cultural hub"
+    },
+    {
+        "name":"Palace",
+        "prompt":"Palace, opulent, sprawling gardens"
+    },
+    {
+        "name":"Pavilion",
+        "prompt":"Pavilion, open, recreational use"
+    },
+    {
+        "name":"Power Plant",
+        "prompt":"Power Plant, massive, industrial design"
+    },
+    {
+        "name":"Prison",
+        "prompt":"Prison, secure, barred windows"
+    },
+    {
+        "name":"Restaurant",
+        "prompt":"Restaurant, inviting, themed decor"
+    },
+    {
+        "name":"Retail Store",
+        "prompt":"Retail Store, spacious, customer-friendly"
+    },
+    {
+        "name":"School",
+        "prompt":"School, educational, playgrounds"
+    },
+    {
+        "name":"Shopping Mall",
+        "prompt":"Shopping Mall, multiple levels, central atrium"
+    },
+    {
+        "name":"Skyscraper",
+        "prompt":"Skyscraper, towering, steel and glass"
+    },
+    {
+        "name":"Stadium",
+        "prompt":"Stadium, large seating capacity, open field"
+    },
+    {
+        "name":"Subway Station",
+        "prompt":"Subway Station, underground, bustling"
+    },
+    {
+        "name":"Temple",
+        "prompt":"Temple, spiritual, ornate carvings"
+    },
+    {
+        "name":"Theater",
+        "prompt":"Theater, stage, dramatic architecture"
+    },
+    {
+        "name":"Townhouse",
+        "prompt":"Townhouse, connected units, urban"
+    },
+    {
+        "name":"Train Station",
+        "prompt":"Train Station, historical, busy"
+    },
+    {
+        "name":"University",
+        "prompt":"University, historic buildings, large campus"
+    },
+    {
+        "name":"Villa",
+        "prompt":"Villa, luxurious, landscaped gardens"
+    },
+    {
+        "name":"Warehouse",
+        "prompt":"Warehouse, large, storage capabilities"
+    },
+    {
+        "name":"Water Tower",
+        "prompt":"Water Tower, functional, elevated"
+    },
+    {
+        "name":"Windmill",
+        "prompt":"Windmill, traditional, functional blades"
+    },
+    {
+        "name":"Winery",
+        "prompt":"Winery, rustic, vineyard views"
+    },
+    {
+        "name":"Zoo",
+        "prompt":"Zoo, diverse habitats, family-oriented"
+    },
+    {
+        "name":"Church",
+        "prompt":"Church, spire, community gathering spot"
+    },
+    {
+        "name":"Gymnasium",
+        "prompt":"Gymnasium, sport-focused, large indoor court"
+    },
+    {
+        "name":"Lodge",
+        "prompt":"Lodge, cozy, nestled in nature"
+    },
+    {
+        "name":"Monument",
+        "prompt":"Monument, commemorative, prominent design"
+    }
+]

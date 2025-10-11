@@ -1,0 +1,14 @@
+[
+    {
+        "name":"exterior",
+        "prompt":"exterior view"
+    },
+    {
+        "name":"interior",
+        "prompt":"interior view"
+    },
+    {
+        "name":"landscape",
+        "prompt":"landscape"
+    }
+]

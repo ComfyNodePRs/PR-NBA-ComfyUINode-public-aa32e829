@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Baroque",
+        "prompt":"Baroque, ornate details, grand scale"
+    },
+    {
+        "name":"Bauhaus",
+        "prompt":"Bauhaus, functional form, minimal ornament"
+    },
+    {
+        "name":"Brutalism",
+        "prompt":"Brutalism, raw concrete, geometric mass"
+    },
+    {
+        "name":"Byzantine",
+        "prompt":"Byzantine, domes, rich mosaics"
+    },
+    {
+        "name":"Colonial",
+        "prompt":"Colonial, symmetrical facades, shuttered windows"
+    },
+    {
+        "name":"Constructivism",
+        "prompt":"Constructivism, abstract forms, industrial"
+    },
+    {
+        "name":"Deconstructivism",
+        "prompt":"Deconstructivism, fragmented forms, fluidity"
+    },
+    {
+        "name":"Gothic",
+        "prompt":"Gothic, pointed arches, stained glass"
+    },
+    {
+        "name":"International Style",
+        "prompt":"International Style, glass curtain walls"
+    },
+    {
+        "name":"Modernism",
+        "prompt":"Modernism, open spaces, clean lines"
+    },
+    {
+        "name":"Neoclassical",
+        "prompt":"Neoclassical, tall columns, grand entrances"
+    },
+    {
+        "name":"Palladian",
+        "prompt":"Palladian, symmetry, classical proportions"
+    },
+    {
+        "name":"Postmodernism",
+        "prompt":"Postmodernism, bold colors, eclectic forms"
+    },
+    {
+        "name":"Renaissance",
+        "prompt":"Renaissance, balanced proportions, harmony"
+    },
+    {
+        "name":"Rococo",
+        "prompt":"Rococo, intricate detailing, light colors"
+    },
+    {
+        "name":"Romanesque",
+        "prompt":"Romanesque, thick walls, rounded arches"
+    },
+    {
+        "name":"Shingle Style",
+        "prompt":"Shingle Style, wood shingles, asymmetry"
+    },
+    {
+        "name":"Tudor",
+        "prompt":"Tudor, steeply pitched roofs, brickwork"
+    },
+    {
+        "name":"Victorian",
+        "prompt":"Victorian, ornate trim, vibrant facades"
+    },
+    {
+        "name":"Art Deco",
+        "prompt":"Art Deco, bold geometric patterns"
+    }
+]

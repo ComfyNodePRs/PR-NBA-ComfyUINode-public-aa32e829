@@ -1,0 +1,122 @@
+[
+    {
+        "name":"Airy",
+        "prompt":"Airy facade, open design, light permeability"
+    },
+    {
+        "name":"Bold",
+        "prompt":"Bold facade, striking colors, standout features"
+    },
+    {
+        "name":"Classic",
+        "prompt":"Classic facade, timeless elegance, refined details"
+    },
+    {
+        "name":"Crumbling",
+        "prompt":"Crumbling facade, weathered edges, aged textures"
+    },
+    {
+        "name":"Decaying",
+        "prompt":"Decaying facade, deteriorating materials, somber mood"
+    },
+    {
+        "name":"Elegant",
+        "prompt":"Elegant facade, sophisticated curves, ornate trim"
+    },
+    {
+        "name":"Flamboyant",
+        "prompt":"Flamboyant facade, extravagant decorations, vivid"
+    },
+    {
+        "name":"Gleaming",
+        "prompt":"Gleaming facade, reflective surfaces, polished shine"
+    },
+    {
+        "name":"Grand",
+        "prompt":"Grand facade, imposing size, majestic presence"
+    },
+    {
+        "name":"Historic",
+        "prompt":"Historic facade, preserved features, heritage rich"
+    },
+    {
+        "name":"Icy",
+        "prompt":"Icy facade, glassy finish, cool tones"
+    },
+    {
+        "name":"Imposing",
+        "prompt":"Imposing facade, dominant height, robust structure"
+    },
+    {
+        "name":"Intricate",
+        "prompt":"Intricate facade, detailed carvings, complex designs"
+    },
+    {
+        "name":"Lush",
+        "prompt":"Lush facade, abundant greenery, vibrant plants"
+    },
+    {
+        "name":"Majestic",
+        "prompt":"Majestic facade, grand scale, regal appearance"
+    },
+    {
+        "name":"Minimalist",
+        "prompt":"Minimalist facade, sparse elements, clean lines"
+    },
+    {
+        "name":"Modern",
+        "prompt":"Modern facade, contemporary materials, sleek lines"
+    },
+    {
+        "name":"Ornate",
+        "prompt":"Ornate facade, elaborate details, rich decorations"
+    },
+    {
+        "name":"Pristine",
+        "prompt":"Pristine facade, immaculate condition, spotless"
+    },
+    {
+        "name":"Quaint",
+        "prompt":"Quaint facade, charmingly old-fashioned, picturesque"
+    },
+    {
+        "name":"Rugged",
+        "prompt":"Rugged facade, tough materials, sturdy appearance"
+    },
+    {
+        "name":"Sleek",
+        "prompt":"Sleek facade, smooth lines, streamlined form"
+    },
+    {
+        "name":"Stark",
+        "prompt":"Stark facade, bare structure, minimal ornament"
+    },
+    {
+        "name":"Sturdy",
+        "prompt":"Sturdy facade, strong build, reliable structure"
+    },
+    {
+        "name":"Textured",
+        "prompt":"Textured facade, tactile surfaces, visible patterns"
+    },
+    {
+        "name":"Traditional",
+        "prompt":"Traditional facade, classic designs, cultural heritage"
+    },
+    {
+        "name":"Transparent",
+        "prompt":"Transparent facade, clear facades, visible interiors"
+    },
+    {
+        "name":"Vibrant",
+        "prompt":"Vibrant facade, lively colors, dynamic appearance"
+    },
+    {
+        "name":"Weathered",
+        "prompt":"Weathered facade, natural aging, rustic charm"
+    },
+    {
+        "name":"Whimsical",
+        "prompt":"Whimsical facade, playful designs, unique features"
+    }
+]

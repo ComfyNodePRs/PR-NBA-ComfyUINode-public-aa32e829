@@ -1,0 +1,42 @@
+[
+    {
+        "name":"Green Roof",
+        "prompt":"Green Roof, rooftop garden, lush vegetation"
+    },
+    {
+        "name":"Vertical Garden",
+        "prompt":"Vertical Garden, living wall, cascading plants"
+    },
+    {
+        "name":"Urban Farming",
+        "prompt":"Urban Farming, city agriculture, edible greens"
+    },
+    {
+        "name":"Courtyard Garden",
+        "prompt":"Courtyard Garden, enclosed space, central greenery"
+    },
+    {
+        "name":"Community Garden",
+        "prompt":"Community Garden, shared plots, vibrant plant life"
+    },
+    {
+        "name":"Rain Garden",
+        "prompt":"Rain Garden, water management, native plants"
+    },
+    {
+        "name":"Pocket Park",
+        "prompt":"Pocket Park, small urban oasis, local flora"
+    },
+    {
+        "name":"Green Facade",
+        "prompt":"Green Facade, plant-covered walls, climbing vines"
+    },
+    {
+        "name":"Botanical Garden",
+        "prompt":"Botanical Garden, diverse plant species, educational"
+    },
+    {
+        "name":"Indoor Greenery",
+        "prompt":"Indoor Greenery, houseplants, biophilic design"
+    }
+]

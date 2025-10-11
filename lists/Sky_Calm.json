@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Sunny",
+        "prompt":"Sunny sky"
+    },
+    {
+        "name":"Cloudy",
+        "prompt":"Cloudy sky"
+    },
+    {
+        "name":"Rainy",
+        "prompt":"Rainy sky"
+    },
+    {
+        "name":"Windy",
+        "prompt":"Windy sky"
+    },
+    {
+        "name":"Stormy",
+        "prompt":"Stormy sky"
+    },
+    {
+        "name":"Thunderstorm",
+        "prompt":"Thunderstorm sky"
+    },
+    {
+        "name":"Snowy",
+        "prompt":"Snowy sky"
+    },
+    {
+        "name":"Foggy",
+        "prompt":"Foggy sky"
+    },
+    {
+        "name":"Misty",
+        "prompt":"Misty sky"
+    },
+    {
+        "name":"Hazy",
+        "prompt":"Hazy sky"
+    },
+    {
+        "name":"Overcast",
+        "prompt":"Overcast sky"
+    },
+    {
+        "name":"Partly cloudy",
+        "prompt":"Partly cloudy sky"
+    },
+    {
+        "name":"Clear",
+        "prompt":"Clear sky"
+    },
+    {
+        "name":"Hot",
+        "prompt":"Hot sky"
+    },
+    {
+        "name":"Cold",
+        "prompt":"Cold sky"
+    },
+    {
+        "name":"Warm",
+        "prompt":"Warm sky"
+    },
+    {
+        "name":"Humid",
+        "prompt":"Humid sky"
+    },
+    {
+        "name":"Dry",
+        "prompt":"Dry sky"
+    },
+    {
+        "name":"Wet",
+        "prompt":"Wet sky"
+    },
+    {
+        "name":"Breezy",
+        "prompt":"Breezy sky"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Classic White",
+        "prompt":"White"
+    },
+    {
+        "name":"Modern Gray",
+        "prompt":"Light Gray"
+    },
+    {
+        "name":"Earthy Tones",
+        "prompt":"Beige"
+    },
+    {
+        "name":"Bold Contrast",
+        "prompt":"Black"
+    },
+    {
+        "name":"Coastal Blue",
+        "prompt":"Light Blue"
+    },
+    {
+        "name":"Natural Green",
+        "prompt":"Olive Green"
+    },
+    {
+        "name":"Urban Chic",
+        "prompt":"Charcoal"
+    },
+    {
+        "name":"Warm Terracotta",
+        "prompt":"Terracotta"
+    },
+    {
+        "name":"Cool Neutrals",
+        "prompt":"Slate Gray"
+    },
+    {
+        "name":"Vibrant Red",
+        "prompt":"Deep Red"
+    },
+    {
+        "name":"Rustic Barn",
+        "prompt":"Barn Red"
+    },
+    {
+        "name":"Subtle Lavender",
+        "prompt":"Lavender"
+    },
+    {
+        "name":"Elegant Black",
+        "prompt":"Black"
+    },
+    {
+        "name":"Sophisticated Navy",
+        "prompt":"Navy Blue"
+    },
+    {
+        "name":"Calm Pastels",
+        "prompt":"Pastel Pink"
+    },
+    {
+        "name":"Modern Monochrome",
+        "prompt":"Dark Gray"
+    },
+    {
+        "name":"Industrial Chic",
+        "prompt":"Rust"
+    },
+    {
+        "name":"Fresh Citrus",
+        "prompt":"Lemon Yellow"
+    },
+    {
+        "name":"Luxurious Gold",
+        "prompt":"Gold"
+    },
+    {
+        "name":"Tranquil Teal",
+        "prompt":"Teal"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Boxy",
+        "prompt":"Simple, rectangular, functional volume"
+    },
+    {
+        "name":"Cubic",
+        "prompt":"Cube-shaped, symmetrical, minimalist"
+    },
+    {
+        "name":"Cylindrical",
+        "prompt":"Round, vertical cylinder, sleek"
+    },
+    {
+        "name":"Dome",
+        "prompt":"Hemispherical, large span, structural"
+    },
+    {
+        "name":"Geodesic Dome",
+        "prompt":"Spherical, triangulated facets, efficient"
+    },
+    {
+        "name":"Organic",
+        "prompt":"Curved, flowing, nature-inspired"
+    },
+    {
+        "name":"Pyramidal",
+        "prompt":"Triangular, wide base, tapering top"
+    },
+    {
+        "name":"Rectilinear",
+        "prompt":"Straight lines, right angles, straightforward"
+    },
+    {
+        "name":"Sculptural",
+        "prompt":"Artistic, fluid forms, unique shapes"
+    },
+    {
+        "name":"Spherical",
+        "prompt":"Globe-shaped, smooth, balanced"
+    },
+    {
+        "name":"Stepped",
+        "prompt":"Layered, terraced, hierarchical"
+    },
+    {
+        "name":"Tapered",
+        "prompt":"Narrowing towards the top, sleek"
+    },
+    {
+        "name":"Tent-like",
+        "prompt":"Fabric-covered, tensile structure"
+    },
+    {
+        "name":"Triangular",
+        "prompt":"Angular, three sides, geometric"
+    },
+    {
+        "name":"U-shaped",
+        "prompt":"Open, courtyard creating shape"
+    },
+    {
+        "name":"Undulating",
+        "prompt":"Wave-like, rhythmic forms, dynamic"
+    },
+    {
+        "name":"Zigzag",
+        "prompt":"Sharp angles, jagged form, bold"
+    },
+    {
+        "name":"Hexagonal",
+        "prompt":"Six-sided, balanced, modular"
+    },
+    {
+        "name":"Oval",
+        "prompt":"Elliptical, elongated circle, smooth"
+    },
+    {
+        "name":"Spiral",
+        "prompt":"Helical, ascending or descending, dynamic"
+    }
+]

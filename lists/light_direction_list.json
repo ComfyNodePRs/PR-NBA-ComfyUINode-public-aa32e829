@@ -1,0 +1,42 @@
+[
+    {
+    "name": "from above",
+    "prompt": "from top"
+    },
+    {
+    "name": "from below",
+    "prompt": "from bottom"
+    },
+    {
+    "name": "from the right",
+    "prompt": "from right"
+    },
+    {
+    "name": "from the left",
+    "prompt": "from left"
+    },
+    {
+    "name": "from the front",
+    "prompt": "from front"
+    },
+    {
+    "name": "from the rear",
+    "prompt": "from rear"
+    },
+    {
+    "name": "from top right",
+    "prompt": "from top-right"
+    },
+    {
+    "name": "from top left",
+    "prompt": "from top-left"
+    },
+    {
+    "name": "from the bottom right",
+    "prompt": "from bottom-right"
+    },
+    {
+    "name": "from bottom left",
+    "prompt": "from bottom-left"
+    }
+   ]

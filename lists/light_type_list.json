@@ -1,0 +1,130 @@
+[
+    {
+    "name": "Natural sunlight",
+    "prompt": "Natural sunlight"
+    },
+    {
+    "name": "Soft ambient light",
+    "prompt": "Soft ambient light"
+    },
+    {
+    "name": "Strong Sunshine",
+    "prompt": "Harsh sunlight"
+    },
+    {
+    "name": "Cloudy",
+    "prompt": "Overcast sky"
+    },
+    {
+    "name": "Sunset Afterglow",
+    "prompt": "Sunset glow"
+    },
+    {
+    "name": "Sunrise Warmth",
+    "prompt": "Sunrise warmth"
+    },
+    {
+    "name": "Dusk Color",
+    "prompt": "Twilight hues"
+    },
+    {
+    "name": "candlelight",
+    "prompt": "Candlelight"
+    },
+    {
+    "name": "incandescent light",
+    "prompt": "Incandescent lighting"
+    },
+    {
+    "name": "Fluorescent lighting",
+    "prompt": "Fluorescent lighting"
+    },
+    {
+    "name": "Moonlight",
+    "prompt": "Moonlight"
+    },
+    {
+    "name": "Mottled Sunshine",
+    "prompt": "Dappled sunlight"
+    },
+    {
+    "name": "Backlit silhouette",
+    "prompt": "Backlit silhouette"
+    },
+    {
+    "name": "Spotlight",
+    "prompt": "Spotlight"
+    },
+    {
+    "name": "rim light",
+    "prompt": "Rim lighting"
+    },
+    {
+    "name": "火光",
+    "prompt": "Firelight"
+    },
+    {
+    "name": "city street light",
+    "prompt": "City streetlights"
+    },
+    {
+    "name": "Studio lighting",
+    "prompt": "Studio lighting"
+    },
+    {
+    "name": "Lantern Light",
+    "prompt": "Lantern light"
+    },
+    {
+    "name": "tungsten light",
+    "prompt": "Tungsten lighting"
+    },
+    {
+    "name": "Cloudy diffuse light",
+    "prompt": "Cloudy day diffused light"
+    },
+    {
+    "name": "skylight",
+    "prompt": "Skylight"
+    },
+    {
+    "name": "Golden Hour Light",
+    "prompt": "Golden hour light"
+    },
+    {
+    "name": "Blue hour light",
+    "prompt": "Blue hour light"
+    },
+    {
+    "name": "Flash Photography",
+    "prompt": "Flash photography"
+    },
+    {
+    "name": "stage lighting",
+    "prompt": "Stage lighting"
+    },
+    {
+    "name": "Neon",
+    "prompt": "Neon lights"
+    },
+    {
+    "name": "Torchlight",
+    "prompt": "Torchlight"
+    },
+    {
+    "name": "Softbox Lighting",
+    "prompt": "Softbox lighting"
+    },
+    {
+    "name": "rim light",
+    "prompt": "Rim light"
+    },
+    {
+    "name": "Lightning",
+    "prompt": "Lightning"
+    },
+    {
+    "name": "Abstract light and shadow",
+    "prompt": "Abstract light patterns"
+    }
+   ]

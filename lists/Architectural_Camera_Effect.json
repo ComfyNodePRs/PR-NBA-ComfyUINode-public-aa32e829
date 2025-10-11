@@ -1,0 +1,202 @@
+[
+    {
+        "name":"Long exposure",
+        "prompt":"Long exposure"
+    },
+    {
+        "name":"Wide-angle",
+        "prompt":"Wide-angle"
+    },
+    {
+        "name":"HDR (High Dynamic Range)",
+        "prompt":"HDR (High Dynamic Range)"
+    },
+    {
+        "name":"Panorama",
+        "prompt":"Panorama"
+    },
+    {
+        "name":"Tilt-shift",
+        "prompt":"Tilt-shift"
+    },
+    {
+        "name":"Fish-eye",
+        "prompt":"Fish-eye"
+    },
+    {
+        "name":"Bokeh",
+        "prompt":"Bokeh"
+    },
+    {
+        "name":"Silhouette",
+        "prompt":"Silhouette"
+    },
+    {
+        "name":"Light painting",
+        "prompt":"Light painting"
+    },
+    {
+        "name":"Multiple exposures",
+        "prompt":"Multiple exposures"
+    },
+    {
+        "name":"Infrared",
+        "prompt":"Infrared"
+    },
+    {
+        "name":"Black and white",
+        "prompt":"Black and white"
+    },
+    {
+        "name":"Sepia",
+        "prompt":"Sepia"
+    },
+    {
+        "name":"Soft focus",
+        "prompt":"Soft focus"
+    },
+    {
+        "name":"Lens flare",
+        "prompt":"Lens flare"
+    },
+    {
+        "name":"Reflection",
+        "prompt":"Reflection"
+    },
+    {
+        "name":"Symmetry",
+        "prompt":"Symmetry"
+    },
+    {
+        "name":"Minimalism",
+        "prompt":"Minimalism"
+    },
+    {
+        "name":"High contrast",
+        "prompt":"High contrast"
+    },
+    {
+        "name":"Low key",
+        "prompt":"Low key"
+    },
+    {
+        "name":"High key",
+        "prompt":"High key"
+    },
+    {
+        "name":"Selective focus",
+        "prompt":"Selective focus"
+    },
+    {
+        "name":"Texture",
+        "prompt":"Texture"
+    },
+    {
+        "name":"Shadows",
+        "prompt":"Shadows"
+    },
+    {
+        "name":"Reflections",
+        "prompt":"Reflections"
+    },
+    {
+        "name":"Leading lines",
+        "prompt":"Leading lines"
+    },
+    {
+        "name":"Framing",
+        "prompt":"Framing"
+    },
+    {
+        "name":"Minimal distortion",
+        "prompt":"Minimal distortion"
+    },
+    {
+        "name":"Color pop",
+        "prompt":"Color pop"
+    },
+    {
+        "name":"Shadows and highlights",
+        "prompt":"Shadows and highlights"
+    },
+    {
+        "name":"Dramatic sky",
+        "prompt":"Dramatic sky"
+    },
+    {
+        "name":"Golden hour",
+        "prompt":"Golden hour"
+    },
+    {
+        "name":"Blue hour",
+        "prompt":"Blue hour"
+    },
+    {
+        "name":"Starburst",
+        "prompt":"Starburst"
+    },
+    {
+        "name":"Motion blur",
+        "prompt":"Motion blur"
+    },
+    {
+        "name":"Light trails",
+        "prompt":"Light trails"
+    },
+    {
+        "name":"Architectural details",
+        "prompt":"Architectural details"
+    },
+    {
+        "name":"Abstract",
+        "prompt":"Abstract"
+    },
+    {
+        "name":"Minimalistic composition",
+        "prompt":"Minimalistic composition"
+    },
+    {
+        "name":"Urban decay",
+        "prompt":"Urban decay"
+    },
+    {
+        "name":"Negative space",
+        "prompt":"Negative space"
+    },
+    {
+        "name":"Point of view",
+        "prompt":"Point of view"
+    },
+    {
+        "name":"Symmetrical composition",
+        "prompt":"Symmetrical composition"
+    },
+    {
+        "name":"Rule of thirds",
+        "prompt":"Rule of thirds"
+    },
+    {
+        "name":"Centered composition",
+        "prompt":"Centered composition"
+    },
+    {
+        "name":"Diagonal lines",
+        "prompt":"Diagonal lines"
+    },
+    {
+        "name":"Vertical perspective",
+        "prompt":"Vertical perspective"
+    },
+    {
+        "name":"Horizontal perspective",
+        "prompt":"Horizontal perspective"
+    },
+    {
+        "name":"Dappled light",
+        "prompt":"Dappled light"
+    },
+    {
+        "name":"Subtle vignetting",
+        "prompt":"Subtle vignetting"
+    }
+]

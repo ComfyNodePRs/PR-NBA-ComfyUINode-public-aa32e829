@@ -1,0 +1,82 @@
+[
+    {
+        "name":"eye-level",
+        "prompt":"eye-level"
+    },
+    {
+        "name":"bird's-eye view",
+        "prompt":"bird's-eye view"
+    },
+    {
+        "name":"worm's-eye view",
+        "prompt":"worm's-eye view"
+    },
+    {
+        "name":"overhead shot",
+        "prompt":"overhead shot"
+    },
+    {
+        "name":"tilted angle",
+        "prompt":"tilted angle"
+    },
+    {
+        "name":"oblique angle",
+        "prompt":"oblique angle"
+    },
+    {
+        "name":"parallel angle",
+        "prompt":"parallel angle"
+    },
+    {
+        "name":"three-quarter view",
+        "prompt":"three-quarter view"
+    },
+    {
+        "name":"forced perspective",
+        "prompt":"forced perspective"
+    },
+    {
+        "name":"low angle",
+        "prompt":"low angle"
+    },
+    {
+        "name":"high angle",
+        "prompt":"high angle"
+    },
+    {
+        "name":"front-facing",
+        "prompt":"front-facing"
+    },
+    {
+        "name":"rear-facing",
+        "prompt":"rear-facing"
+    },
+    {
+        "name":"interior shot",
+        "prompt":"interior shot"
+    },
+    {
+        "name":"exterior shot",
+        "prompt":"exterior shot"
+    },
+    {
+        "name":"close-up",
+        "prompt":"close-up"
+    },
+    {
+        "name":"wide-angle",
+        "prompt":"wide-angle"
+    },
+    {
+        "name":"long shot",
+        "prompt":"long shot"
+    },
+    {
+        "name":"aerial shot",
+        "prompt":"aerial shot"
+    },
+    {
+        "name":"ground-level shot",
+        "prompt":"ground-level shot"
+    }
+]

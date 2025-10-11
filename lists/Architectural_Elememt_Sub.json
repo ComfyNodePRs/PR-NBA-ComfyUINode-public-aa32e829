@@ -1,0 +1,202 @@
+[
+    {
+        "name":"Atrium",
+        "prompt":"Atrium, open central space, skylight"
+    },
+    {
+        "name":"Balcony",
+        "prompt":"Balcony, exterior projection, railings"
+    },
+    {
+        "name":"Cornice",
+        "prompt":"Cornice, decorative crown, upper wall trim"
+    },
+    {
+        "name":"Dome",
+        "prompt":"Dome, curved roof, prominent skyline feature"
+    },
+    {
+        "name":"Facade Lighting",
+        "prompt":"Facade Lighting, illuminated exterior, night highlight"
+    },
+    {
+        "name":"Gargoyle",
+        "prompt":"Gargoyle, carved drain spout, gothic ornament"
+    },
+    {
+        "name":"Glass Curtain Wall",
+        "prompt":"Glass Curtain Wall, transparent facade, modern"
+    },
+    {
+        "name":"Handrail",
+        "prompt":"Handrail, safety support, stair accessory"
+    },
+    {
+        "name":"Keystone",
+        "prompt":"Keystone, central wedge, arch crown"
+    },
+    {
+        "name":"Louver",
+        "prompt":"Louver, angled slats, ventilation control"
+    },
+    {
+        "name":"Mansard Roof",
+        "prompt":"Mansard Roof, dual-pitched, habitable attic"
+    },
+    {
+        "name":"Mosaic",
+        "prompt":"Mosaic, intricate tile work, visual story"
+    },
+    {
+        "name":"Obelisk",
+        "prompt":"Obelisk, tall pillar, pointed top"
+    },
+    {
+        "name":"Parapet",
+        "prompt":"Parapet, low wall on roof edge, safety"
+    },
+    {
+        "name":"Pergola",
+        "prompt":"Pergola, garden feature, lattice cover"
+    },
+    {
+        "name":"Pilaster",
+        "prompt":"Pilaster, flat column, wall embedded"
+    },
+    {
+        "name":"Quoin",
+        "prompt":"Quoin, corner stones, visual emphasis"
+    },
+    {
+        "name":"Railing",
+        "prompt":"Railing, protective barrier, design element"
+    },
+    {
+        "name":"Sconce",
+        "prompt":"Sconce, wall-mounted light, decorative"
+    },
+    {
+        "name":"Shutter",
+        "prompt":"Shutter, window cover, functional or decorative"
+    },
+    {
+        "name":"Skylight",
+        "prompt":"Skylight, ceiling window, natural light"
+    },
+    {
+        "name":"Spire",
+        "prompt":"Spire, tall tower peak, ornamental"
+    },
+    {
+        "name":"Stained Glass",
+        "prompt":"Stained Glass, colored panes, narrative art"
+    },
+    {
+        "name":"Staircase",
+        "prompt":"Staircase, architectural transit between floors"
+    },
+    {
+        "name":"Statue",
+        "prompt":"Statue, sculptural figure, adornment"
+    },
+    {
+        "name":"Terrace",
+        "prompt":"Terrace, elevated patio, outdoor extension"
+    },
+    {
+        "name":"Turret",
+        "prompt":"Turret, small tower, castle-like feature"
+    },
+    {
+        "name":"Vault",
+        "prompt":"Vault, arched ceiling, structural elegance"
+    },
+    {
+        "name":"Veneer",
+        "prompt":"Veneer, surface covering, aesthetic finish"
+    },
+    {
+        "name":"Veranda",
+        "prompt":"Veranda, roofed platform, wrapped around building"
+    },
+    {
+        "name":"Archway",
+        "prompt":"Archway, curved entrance, transitional space"
+    },
+    {
+        "name":"Column",
+        "prompt":"Column, vertical support, classical"
+    },
+    {
+        "name":"Cresting",
+        "prompt":"Cresting, decorative roof ridge, ornate ironwork"
+    },
+    {
+        "name":"Cupola",
+        "prompt":"Cupola, small dome on a roof, lookout"
+    },
+    {
+        "name":"Dormer",
+        "prompt":"Dormer, window projecting from a sloped roof"
+    },
+    {
+        "name":"Finial",
+        "prompt":"Finial, decorative top, architectural accent"
+    },
+    {
+        "name":"Fretwork",
+        "prompt":"Fretwork, ornamental design, lattice"
+    },
+    {
+        "name":"Gable",
+        "prompt":"Gable, triangular roof end, classic"
+    },
+    {
+        "name":"Lintel",
+        "prompt":"Lintel, horizontal support over openings"
+    },
+    {
+        "name":"Marquee",
+        "prompt":"Marquee, projecting sign or canopy, entrance"
+    },
+    {
+        "name":"Niche",
+        "prompt":"Niche, recess in a wall, for display"
+    },
+    {
+        "name":"Ornament",
+        "prompt":"Ornament, decor piece, facade enhancement"
+    },
+    {
+        "name":"Pediment",
+        "prompt":"Pediment, triangular upper part, entrance"
+    },
+    {
+        "name":"Portico",
+        "prompt":"Portico, roofed porch, columned entrance"
+    },
+    {
+        "name":"Relief",
+        "prompt":"Relief, sculpted wall decoration, depth"
+    },
+    {
+        "name":"Soffit",
+        "prompt":"Soffit, underside component, eaves cover"
+    },
+    {
+        "name":"Solarium",
+        "prompt":"Solarium, glass-enclosed room, sun exposure"
+    },
+    {
+        "name":"Transom",
+        "prompt":"Transom, window over door, extra light"
+    },
+    {
+        "name":"Trellis",
+        "prompt":"Trellis, framework for climbing plants, garden"
+    },
+    {
+        "name":"Ziggurat",
+        "prompt":"Ziggurat, terraced pyramid, ancient massive"
+    }
+]

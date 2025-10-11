@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Frank Lloyd Wright",
+        "prompt":"Organic Architecture, harmony with nature"
+    },
+    {
+        "name":"Zaha Hadid",
+        "prompt":"Futurism, fluid, dynamic forms"
+    },
+    {
+        "name":"Le Corbusier",
+        "prompt":"Modernism, functional, geometric"
+    },
+    {
+        "name":"Norman Foster",
+        "prompt":"High-tech, modern materials, sleek lines"
+    },
+    {
+        "name":"I.M. Pei",
+        "prompt":"Modernist, geometric clarity, bold shapes"
+    },
+    {
+        "name":"Renzo Piano",
+        "prompt":"High-tech, transparent, light structures"
+    },
+    {
+        "name":"Ludwig Mies van der Rohe",
+        "prompt":"Minimalism, open spaces, glass and steel"
+    },
+    {
+        "name":"Frank Gehry",
+        "prompt":"Deconstructivism, sculptural, chaotic"
+    },
+    {
+        "name":"Santiago Calatrava",
+        "prompt":"Structural Expressionism, sculpted lines"
+    },
+    {
+        "name":"Jean Nouvel",
+        "prompt":"Modernism, innovative, culturally reflective"
+    },
+    {
+        "name":"Tadao Ando",
+        "prompt":"Minimalism, concrete, light play"
+    },
+    {
+        "name":"Daniel Libeskind",
+        "prompt":"Deconstructivism, angular, emotive"
+    },
+    {
+        "name":"Bjarke Ingels",
+        "prompt":"Sustainable modernism, playful designs"
+    },
+    {
+        "name":"Louis Kahn",
+        "prompt":"Monumentalism, geometric, timeless materials"
+    },
+    {
+        "name":"Oscar Niemeyer",
+        "prompt":"Modernism, curves, expressive forms"
+    },
+    {
+        "name":"Antoni Gaud\u00ed",
+        "prompt":"Catalan Modernism, organic, intricate"
+    },
+    {
+        "name":"Philip Johnson",
+        "prompt":"Postmodernism, sleek, transparent"
+    },
+    {
+        "name":"Eero Saarinen",
+        "prompt":"Futurist, sweeping curves, innovative"
+    },
+    {
+        "name":"Carlo Scarpa",
+        "prompt":"Modernism, detailed, artisanal touch"
+    },
+    {
+        "name":"Richard Rogers",
+        "prompt":"High-tech, structural elements exposed"
+    }
+]

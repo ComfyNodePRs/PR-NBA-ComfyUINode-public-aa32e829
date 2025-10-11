@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Cornice",
+        "prompt":"Cornice, decorative upper edge, crown molding"
+    },
+    {
+        "name":"Frieze",
+        "prompt":"Frieze, horizontal band, sculpted reliefs"
+    },
+    {
+        "name":"Pilaster",
+        "prompt":"Pilaster, flat column, decorative support"
+    },
+    {
+        "name":"Capital",
+        "prompt":"Capital, ornate top of column, classical detail"
+    },
+    {
+        "name":"Architrave",
+        "prompt":"Architrave, main beam, classical entablature"
+    },
+    {
+        "name":"Balustrade",
+        "prompt":"Balustrade, row of small columns, railing"
+    },
+    {
+        "name":"Cartouche",
+        "prompt":"Cartouche, oval decorative frame, elaborate"
+    },
+    {
+        "name":"Caryatid",
+        "prompt":"Caryatid, sculpted female figure, column support"
+    },
+    {
+        "name":"Rosette",
+        "prompt":"Rosette, circular floral motif, intricate"
+    },
+    {
+        "name":"Spandrel",
+        "prompt":"Spandrel, space between arches, decorative"
+    },
+    {
+        "name":"Tracery",
+        "prompt":"Tracery, stonework patterns, Gothic windows"
+    },
+    {
+        "name":"Modillion",
+        "prompt":"Modillion, decorative bracket, cornice support"
+    },
+    {
+        "name":"Finial",
+        "prompt":"Finial, ornamental top, spire or pinnacle"
+    },
+    {
+        "name":"Quoin",
+        "prompt":"Quoin, corner stones, alternating size"
+    },
+    {
+        "name":"Tympanum",
+        "prompt":"Tympanum, decorated arch panel, above doors"
+    },
+    {
+        "name":"Oriel Window",
+        "prompt":"Oriel Window, projecting bay, upper stories"
+    },
+    {
+        "name":"Dentil Molding",
+        "prompt":"Dentil Molding, tooth-like blocks, classical"
+    },
+    {
+        "name":"Stained Glass",
+        "prompt":"Stained Glass, colored glass panels, intricate"
+    },
+    {
+        "name":"Bas-relief",
+        "prompt":"Bas-relief, shallow sculpted figures, low relief"
+    },
+    {
+        "name":"Acanthus Leaf",
+        "prompt":"Acanthus Leaf, stylized leaf, classical motifs"
+    }
+]

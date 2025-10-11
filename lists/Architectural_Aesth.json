@@ -1,0 +1,122 @@
+[
+    {
+        "name":"Abstract Geometry",
+        "prompt":"Abstract Geometry, sharp angles, intersecting lines"
+    },
+    {
+        "name":"Brutal Beauty",
+        "prompt":"Brutal Beauty, raw concrete, harsh forms"
+    },
+    {
+        "name":"Cityscape Twilight",
+        "prompt":"Cityscape Twilight, city lights, dusk skies"
+    },
+    {
+        "name":"Classic Elegance",
+        "prompt":"Classic Elegance, historic facades, symmetrical"
+    },
+    {
+        "name":"Dramatic Shadows",
+        "prompt":"Dramatic Shadows, high contrast, bold silhouettes"
+    },
+    {
+        "name":"Futuristic Visions",
+        "prompt":"Futuristic Visions, sleek surfaces, innovative"
+    },
+    {
+        "name":"Golden Hour Glow",
+        "prompt":"Golden Hour Glow, warm lighting, soft shadows"
+    },
+    {
+        "name":"Industrial Strength",
+        "prompt":"Industrial Strength, rugged textures, steel frames"
+    },
+    {
+        "name":"Minimalist Serenity",
+        "prompt":"Minimalist Serenity, sparse, clean lines"
+    },
+    {
+        "name":"Monochrome Mystique",
+        "prompt":"Monochrome Mystique, black and white, timeless"
+    },
+    {
+        "name":"Neon Nights",
+        "prompt":"Neon Nights, vibrant colors, urban vibe"
+    },
+    {
+        "name":"Old World Charm",
+        "prompt":"Old World Charm, textured walls, historic detail"
+    },
+    {
+        "name":"Overhead Perspectives",
+        "prompt":"Overhead Perspectives, bird's-eye view, layout"
+    },
+    {
+        "name":"Panoramic Views",
+        "prompt":"Panoramic Views, wide angles, horizon spans"
+    },
+    {
+        "name":"Pastel Skies",
+        "prompt":"Pastel Skies, soft colors, tranquil"
+    },
+    {
+        "name":"Reflections on Glass",
+        "prompt":"Reflections on Glass, mirrored facades, clarity"
+    },
+    {
+        "name":"Rhythmic Patterns",
+        "prompt":"Rhythmic Patterns, repetitive motifs, harmony"
+    },
+    {
+        "name":"Rooftop Realms",
+        "prompt":"Rooftop Realms, skyline views, above the city"
+    },
+    {
+        "name":"Rustic Decay",
+        "prompt":"Rustic Decay, abandoned structures, aged textures"
+    },
+    {
+        "name":"Silhouette Secrets",
+        "prompt":"Silhouette Secrets, outlines against light, mystery"
+    },
+    {
+        "name":"Sleek Modernity",
+        "prompt":"Sleek Modernity, polished finishes, new age"
+    },
+    {
+        "name":"Street Level Buzz",
+        "prompt":"Street Level Buzz, lively, ground perspective"
+    },
+    {
+        "name":"Structural Details",
+        "prompt":"Structural Details, close-ups, architectural parts"
+    },
+    {
+        "name":"Sunburst Facades",
+        "prompt":"Sunburst Facades, sunlight peeking, buildings"
+    },
+    {
+        "name":"Twilight Zone",
+        "prompt":"Twilight Zone, fading light, mood setting"
+    },
+    {
+        "name":"Urban Jungle",
+        "prompt":"Urban Jungle, dense buildings, chaotic order"
+    },
+    {
+        "name":"Vibrant Facades",
+        "prompt":"Vibrant Facades, colorful exteriors, lively"
+    },
+    {
+        "name":"Vintage Vignettes",
+        "prompt":"Vintage Vignettes, nostalgic, time-worn"
+    },
+    {
+        "name":"Waterfront Wonders",
+        "prompt":"Waterfront Wonders, reflections, waterfront scene"
+    },
+    {
+        "name":"Zen Spaces",
+        "prompt":"Zen Spaces, peaceful, minimal distractions"
+    }
+]

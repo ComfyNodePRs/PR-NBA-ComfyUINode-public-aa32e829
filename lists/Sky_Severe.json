@@ -1,0 +1,122 @@
+[
+    {
+        "name":"Blizzard",
+        "prompt":"Heavy snowfall, strong winds, whiteout"
+    },
+    {
+        "name":"Tornado",
+        "prompt":"Rotating funnel cloud, debris flying"
+    },
+    {
+        "name":"Hurricane",
+        "prompt":"Eye of storm, intense rain, high winds"
+    },
+    {
+        "name":"Hailstorm",
+        "prompt":"Falling hailstones, overcast sky, damage"
+    },
+    {
+        "name":"Thunderstorm",
+        "prompt":"Dark clouds, lightning, heavy rain"
+    },
+    {
+        "name":"Flash Flood",
+        "prompt":"Rapid water rise, submerged roads, debris"
+    },
+    {
+        "name":"Dust Storm",
+        "prompt":"Dense dust clouds, low visibility, strong winds"
+    },
+    {
+        "name":"Ice Storm",
+        "prompt":"Glazed surfaces, fallen branches, slippery"
+    },
+    {
+        "name":"Heatwave",
+        "prompt":"Scorching sun, heat haze, parched ground"
+    },
+    {
+        "name":"Cold Wave",
+        "prompt":"Frost, icy surfaces, biting cold"
+    },
+    {
+        "name":"Wildfire",
+        "prompt":"Thick smoke, flames, scorched earth"
+    },
+    {
+        "name":"Avalanche",
+        "prompt":"Snow sliding, rapid movement, debris"
+    },
+    {
+        "name":"Squall",
+        "prompt":"Sudden strong winds, dark clouds, rain"
+    },
+    {
+        "name":"Snowstorm",
+        "prompt":"Heavy snow, reduced visibility, accumulation"
+    },
+    {
+        "name":"Monsoon",
+        "prompt":"Torrential rain, dark clouds, flooding"
+    },
+    {
+        "name":"Sandstorm",
+        "prompt":"Blowing sand, reduced visibility, harsh winds"
+    },
+    {
+        "name":"Typhoon",
+        "prompt":"Strong winds, heavy rain, storm surge"
+    },
+    {
+        "name":"Drought",
+        "prompt":"Dry, cracked soil, parched landscape"
+    },
+    {
+        "name":"Lightning Storm",
+        "prompt":"Frequent lightning, thunder, dark clouds"
+    },
+    {
+        "name":"Severe Frost",
+        "prompt":"Thick frost, icy patterns, cold air"
+    },
+    {
+        "name":"Gale",
+        "prompt":"Strong winds, swaying trees, rough seas"
+    },
+    {
+        "name":"Tsunami",
+        "prompt":"Large waves, fast-moving water, coastal damage"
+    },
+    {
+        "name":"Ice Fog",
+        "prompt":"Frozen fog, limited visibility, icy deposits"
+    },
+    {
+        "name":"Waterspout",
+        "prompt":"Tornadic water column, choppy water"
+    },
+    {
+        "name":"Landspout",
+        "prompt":"Dust-filled tornado, swirling debris"
+    },
+    {
+        "name":"Microburst",
+        "prompt":"Intense downward wind, flattened vegetation"
+    },
+    {
+        "name":"Polar Vortex",
+        "prompt":"Extreme cold, icy conditions, strong winds"
+    },
+    {
+        "name":"Derechos",
+        "prompt":"Straight-line winds, damage path, thunderstorms"
+    },
+    {
+        "name":"Volcanic Eruption",
+        "prompt":"Ash plume, lava flow, pyroclastic flows"
+    },
+    {
+        "name":"Storm Surge",
+        "prompt":"Coastal flooding, high waves, wind-driven water"
+    }
+]

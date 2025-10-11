@@ -1,0 +1,122 @@
+[
+    {
+        "name":"Atrium",
+        "prompt":"Atrium, central open space, natural light"
+    },
+    {
+        "name":"Balcony",
+        "prompt":"Balcony, outdoor extension, elevated views"
+    },
+    {
+        "name":"Built-in Shelves",
+        "prompt":"Built-in Shelves, integrated storage, seamless"
+    },
+    {
+        "name":"Cathedral Ceilings",
+        "prompt":"Cathedral Ceilings, high, dramatic height"
+    },
+    {
+        "name":"Clawfoot Tub",
+        "prompt":"Clawfoot Tub, vintage, freestanding"
+    },
+    {
+        "name":"Crown Molding",
+        "prompt":"Crown Molding, decorative trim, elegant detail"
+    },
+    {
+        "name":"Exposed Beams",
+        "prompt":"Exposed Beams, rustic, structural visibility"
+    },
+    {
+        "name":"Fireplace",
+        "prompt":"Fireplace, focal point, cozy warmth"
+    },
+    {
+        "name":"French Doors",
+        "prompt":"French Doors, glass panels, elegant entry"
+    },
+    {
+        "name":"Glass Walls",
+        "prompt":"Glass Walls, transparent, open view"
+    },
+    {
+        "name":"Hardwood Floors",
+        "prompt":"Hardwood Floors, warm, natural wood grain"
+    },
+    {
+        "name":"Kitchen Island",
+        "prompt":"Kitchen Island, central workspace, social hub"
+    },
+    {
+        "name":"Loft",
+        "prompt":"Loft, elevated area, open space"
+    },
+    {
+        "name":"Marble Countertops",
+        "prompt":"Marble Countertops, luxurious, smooth surface"
+    },
+    {
+        "name":"Mezzanine",
+        "prompt":"Mezzanine, intermediate level, open space"
+    },
+    {
+        "name":"Nook",
+        "prompt":"Nook, cozy corner, intimate space"
+    },
+    {
+        "name":"Open Floor Plan",
+        "prompt":"Open Floor Plan, spacious, fluid layout"
+    },
+    {
+        "name":"Pendant Lighting",
+        "prompt":"Pendant Lighting, hanging fixtures, focal light"
+    },
+    {
+        "name":"Recessed Lighting",
+        "prompt":"Recessed Lighting, built-in, subtle illumination"
+    },
+    {
+        "name":"Skylight",
+        "prompt":"Skylight, overhead window, natural light"
+    },
+    {
+        "name":"Spiral Staircase",
+        "prompt":"Spiral Staircase, winding, space-efficient"
+    },
+    {
+        "name":"Sunken Living Room",
+        "prompt":"Sunken Living Room, lowered area, cozy feel"
+    },
+    {
+        "name":"Tile Backsplash",
+        "prompt":"Tile Backsplash, decorative, easy to clean"
+    },
+    {
+        "name":"Tray Ceiling",
+        "prompt":"Tray Ceiling, recessed center, architectural interest"
+    },
+    {
+        "name":"Vaulted Ceilings",
+        "prompt":"Vaulted Ceilings, high, airy feel"
+    },
+    {
+        "name":"Walk-in Closet",
+        "prompt":"Walk-in Closet, spacious, organized storage"
+    },
+    {
+        "name":"Wet Bar",
+        "prompt":"Wet Bar, built-in sink, entertaining space"
+    },
+    {
+        "name":"Window Seat",
+        "prompt":"Window Seat, built-in bench, scenic views"
+    },
+    {
+        "name":"Wood Paneling",
+        "prompt":"Wood Paneling, warm texture, classic look"
+    },
+    {
+        "name":"Wrought Iron Railing",
+        "prompt":"Wrought Iron Railing, ornate, sturdy support"
+    }
+]

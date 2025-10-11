@@ -1,0 +1,122 @@
+[
+    {
+        "name":"Aluminum",
+        "prompt":"Aluminum, lightweight, modern, reflective"
+    },
+    {
+        "name":"Bamboo",
+        "prompt":"Bamboo, sustainable, flexible, natural texture"
+    },
+    {
+        "name":"Brick",
+        "prompt":"Brick, traditional, durable, red or brown hues"
+    },
+    {
+        "name":"Concrete",
+        "prompt":"Concrete, robust, versatile, raw finish"
+    },
+    {
+        "name":"Copper",
+        "prompt":"Copper, weathering, warm metallic tones"
+    },
+    {
+        "name":"Corten Steel",
+        "prompt":"Corten Steel, rust-like appearance, weather-resistant"
+    },
+    {
+        "name":"Fabric",
+        "prompt":"Fabric, tensile, flowing forms, translucent options"
+    },
+    {
+        "name":"Glass",
+        "prompt":"Glass, transparent, sleek, light-enhancing"
+    },
+    {
+        "name":"Granite",
+        "prompt":"Granite, hard, speckled texture, luxury feel"
+    },
+    {
+        "name":"Limestone",
+        "prompt":"Limestone, soft, earthy colors, weatherable"
+    },
+    {
+        "name":"Marble",
+        "prompt":"Marble, elegant, veined patterns, polished"
+    },
+    {
+        "name":"Metal Mesh",
+        "prompt":"Metal Mesh, perforated, industrial look, breathable"
+    },
+    {
+        "name":"Plaster",
+        "prompt":"Plaster, smooth, paintable, classic"
+    },
+    {
+        "name":"Plywood",
+        "prompt":"Plywood, layered, economical, versatile"
+    },
+    {
+        "name":"Polycarbonate",
+        "prompt":"Polycarbonate, lightweight, translucent, impact-resistant"
+    },
+    {
+        "name":"Precast Concrete",
+        "prompt":"Precast Concrete, uniform, modular, efficient"
+    },
+    {
+        "name":"Rammed Earth",
+        "prompt":"Rammed Earth, sustainable, textured, natural layers"
+    },
+    {
+        "name":"Reclaimed Wood",
+        "prompt":"Reclaimed Wood, rustic, eco-friendly, textured"
+    },
+    {
+        "name":"Sandstone",
+        "prompt":"Sandstone, grainy texture, warm colors"
+    },
+    {
+        "name":"Slate",
+        "prompt":"Slate, dense, fine-grained, slate gray"
+    },
+    {
+        "name":"Steel",
+        "prompt":"Steel, strong, industrial, sleek lines"
+    },
+    {
+        "name":"Stone",
+        "prompt":"Stone, natural, rugged, varies in color"
+    },
+    {
+        "name":"Stucco",
+        "prompt":"Stucco, textured finish, Mediterranean vibes"
+    },
+    {
+        "name":"Terracotta",
+        "prompt":"Terracotta, earthy tone, porous, traditional"
+    },
+    {
+        "name":"Thatch",
+        "prompt":"Thatch, organic, cottage feel, insulated"
+    },
+    {
+        "name":"Titanium",
+        "prompt":"Titanium, high strength, corrosion-resistant, silver-gray"
+    },
+    {
+        "name":"Vinyl",
+        "prompt":"Vinyl, versatile, waterproof, range of colors"
+    },
+    {
+        "name":"Wood",
+        "prompt":"Wood, warm, versatile, natural grain"
+    },
+    {
+        "name":"Zinc",
+        "prompt":"Zinc, durable, tarnish-resistant, bluish-white"
+    },
+    {
+        "name":"Composite Materials",
+        "prompt":"Composite Materials, engineered, high performance"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "name":"Colossal",
+        "prompt":"Colossal scale , massive structure , towering presence"
+    },
+    {
+        "name":"Compact",
+        "prompt":"Compact scale , small footprint , space-efficient"
+    },
+    {
+        "name":"Dense",
+        "prompt":"Dense scale , closely packed buildings , limited space"
+    },
+    {
+        "name":"Expansive",
+        "prompt":"Expansive scale , wide areas , broad coverage"
+    },
+    {
+        "name":"Gigantic",
+        "prompt":"Gigantic scale , enormous size , visually dominant"
+    },
+    {
+        "name":"Grandiose",
+        "prompt":"Grandiose scale , impressive scale , lavish"
+    },
+    {
+        "name":"Human-Scale",
+        "prompt":"Human-Scale, relatable size , comfortable"
+    },
+    {
+        "name":"Intimate",
+        "prompt":"Intimate scale , small , personal scale"
+    },
+    {
+        "name":"Large-Scale",
+        "prompt":"Large-Scale , extensive size , vast"
+    },
+    {
+        "name":"Medium-Scale",
+        "prompt":"Medium-Scale, moderate size , average"
+    },
+    {
+        "name":"Micro",
+        "prompt":"Micro scale , tiny , minute details"
+    },
+    {
+        "name":"Miniature",
+        "prompt":"Miniature scale , reduced scale , small model"
+    },
+    {
+        "name":"Monumental",
+        "prompt":"Monumental scale , imposing height , memorable"
+    },
+    {
+        "name":"Oversized",
+        "prompt":"Oversized scale , larger than standard , exaggerated"
+    },
+    {
+        "name":"Petite",
+        "prompt":"Petite scale , delicately small , charming"
+    },
+    {
+        "name":"Spacious",
+        "prompt":"Spacious scale , ample room , open"
+    },
+    {
+        "name":"Substantial",
+        "prompt":"Substantial scale , considerable size , significant"
+    },
+    {
+        "name":"Vast",
+        "prompt":"Vast scale , immense area , unbounded"
+    },
+    {
+        "name":"Wide",
+        "prompt":"Wide scale , broad expanse , open space"
+    },
+    {
+        "name":"Zoomed-In",
+        "prompt":"Zoomed-In scale , close-up detail , focused area"
+    }
+]
